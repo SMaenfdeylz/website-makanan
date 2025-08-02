@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Resep Nasi Goreng</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      padding: 20px;
+      line-height: 1.6;
+    }
+
+    h1 {
+      color: #b53d00;
+    }
+
+    h2 {
+      color: #555;
+    }
+
+    .container {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .flip-img {
+      width: 300px;
+      transition: transform 0.4s ease;
+    }
+
+    .description {
+      font-size: 21px;
+      max-width: 600px;
+    }
+
+    .bahan {
+      margin-top: 30px;
+    }
+
+    video {
+      margin-top: 30px;
+      width: 100%;
+      max-width: 600px;
+      border-radius: 8px;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+    }
+
+    /* Tombol kembali ke beranda */
+    .btn-beranda {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 10px 20px;
+      background-color: #4A148C;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-beranda:hover {
+      background-color: #6A1B9A;
+    }
+
+    .btn-beranda::before {
+      content: '← ';
+    }
+  </style>
+</head>
+<body>
+  <h1>Resep Nasi Goreng Kecap Pedas</h1>
+
+  <div class="container">
+    <img src="images/nasi-goreng.jpg" alt="Nasi Goreng" class="flip-img" id="nasiGoreng">
+    
+    <div class="description">
+      Nasi goreng adalah salah satu hidangan khas Indonesia yang dibuat dari nasi putih yang digoreng bersama bumbu-bumbu seperti bawang merah, bawang putih, kecap manis, cabai, dan garam. Hidangan ini sering disajikan dengan tambahan bahan lain seperti telur, ayam, udang, bakso, atau sosis, tergantung selera dan variasinya.
+
+      Ciri khas nasi goreng adalah aroma wangi dan rasa gurih-manis dari bumbu yang digoreng bersama nasi. Warnanya cenderung kecokelatan karena penggunaan kecap manis. Biasanya, nasi goreng disajikan dengan pelengkap seperti telur mata sapi, acar timun dan wortel, tomat, serta kerupuk.
+    </div>
+  </div>
+
+  <div class="bahan">
+    <h2>Bahan-Bahan:</h2>
+    <ul>
+      <li>2 piring nasi putih</li>
+      <li>2 siung bawang putih, cincang</li>
+      <li>2 butir telur</li>
+      <li>2 sdm kecap manis</li>
+      <li>1 sdm saus sambal</li>
+      <li>Garam & merica secukupnya</li>
+      <li>Minyak untuk menumis</li>
+    </ul>
+  </div>
+
+  <div class="cara">
+    <h2>Cara Membuat:</h2>
+    <ol>
+      <li>Panaskan sedikit minyak, tumis bawang putih hingga harum.</li>
+      <li>Masukkan telur, orak-arik sampai matang.</li>
+      <li>Masukkan nasi, aduk rata.</li>
+      <li>Tambahkan kecap manis, saus sambal, garam, dan merica.</li>
+      <li>Masak dan aduk hingga semua bahan tercampur rata.</li>
+      <li>Sajikan hangat.</li>
+    </ol>
+  </div>
+
+  <!-- SCRIPT untuk efek mirror -->
+  <script>
+    const img = document.getElementById('nasiGoreng');
+
+    img.addEventListener('mouseenter', () => {
+      img.style.transform = 'scaleX(-1)';
+    });
+
+    img.addEventListener('mouseleave', () => {
+      img.style.transform = 'scaleX(1)';
+    });
+  </script>
+
+  <!-- Tombol kembali -->
+  <a href="index.html" class="btn-beranda">Kembali ke Beranda</a>
+</body>
+</html>

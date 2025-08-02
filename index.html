@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Website Masakan Indonesia</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header, footer {
+      background-color: #f08a24;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    nav {
+      background-color: #ffbe76;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+    }
+
+    .sidebar {
+      width: 25%;
+      background-color: #f7d794;
+      padding: 20px;
+    }
+
+    .main-content {
+      width: 75%;
+      padding: 20px;
+    }
+
+    footer {
+      font-size: 14px;
+    }
+
+    /* Tampilan resep populer */
+    .resep-populer {
+      display: flex;
+      align-items: center;
+      border-top: 4px solid orange;
+      padding-top: 20px;
+    }
+
+    .resep-populer img {
+      width: 300px;
+      height: auto;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .resep-populer img:hover {
+      opacity: 0.8;
+    }
+
+    .resep-deskripsi {
+      margin-left: 20px;
+    }
+
+    .resep-deskripsi h2 {
+      margin-top: 0;
+    }
+
+    .resep-link {
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Website Masakan Indonesia</h1>
+    <p>Resep Tradisional Nusantara</p>
+  </header>
+
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="#">Daftar Resep</a>
+    <a href="#">Artikel</a>
+    <a href="#">Kontak</a>
+  </nav>
+
+  <div class="container">
+    <div class="sidebar">
+      <h3>Kategori</h3>
+      <ul>
+        <li><a href="#">Masakan Jawa</a></li>
+        <li><a href="#">Masakan Sumatera</a></li>
+        <li><a href="#">Masakan Kalimantan</a></li>
+      </ul>
+    </div>
+
+    <div class="main-content">
+
+ <!-- Resep Populer: Nasi Goreng -->
+<div class="resep-populer">
+    <a href="nasi-goreng.html" class="resep-link">
+      <img src="images/nasi-goreng.jpg" alt="Nasi Goreng">
+    </a>
+    <div class="resep-deskripsi">
+      <h2>Resep Populer: Nasi Goreng</h2>
+      <p>Nasi goreng adalah makanan khas Indonesia yang sangat populer dan mudah dibuat. Dapat disajikan dengan telur, sayur, dan sambal sesuai selera.</p>
+    </div>
+  </div>
+  
+  <!-- Resep Populer: Rendang -->
+  <div class="resep-populer" style="margin-top: 40px;">
+    <a href="rendang.html" class="resep-link">
+      <img src="images/rendang.jpg" alt="Rendang">
+    </a>
+    <div class="resep-deskripsi">
+      <h2>Resep Populer: Rendang</h2>
+      <p>Rendang adalah masakan daging khas Minangkabau yang dimasak dengan santan dan rempah-rempah hingga kering dan beraroma kuat.</p>
+    </div>
+  </div>
+  
+
+  <footer>
+    © 2025 Website Masakan Indonesia | Instagram: @masakan.id
+  </footer>
+
+</body>
+</html>
